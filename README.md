@@ -14,9 +14,9 @@ My KiCad footprints. Mostly old ICs from the 70s-80s.
 I add chips I can't find footprints for online, expect more in the future.
 I'm usually working on a handful of vintage computer related projects, and am currently developing an 8085 based system with [a friend](https://bsky.app/profile/retroriley.bsky.social).
 
-![](/main/4464.png)
+![](4464.png)
 
-![](/main/8251.png)
+![](8251.png)
 
-![](/main/uPD765.png)
+![](uPD765.png)
 
